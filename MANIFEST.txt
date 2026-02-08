@@ -1,0 +1,20 @@
+Project: Standalone ChatterBot Terminal Client
+
+Language: Python 3.11
+Library: ChatterBot
+Storage: SQLite
+
+Files:
+- chat_cli.py        Standalone terminal chatbot
+- requirements.txt  Python dependencies
+- MANIFEST.txt      Project manifest
+- README.md         Setup and usage instructions
+
+Setup:
+1. Create environment (Python 3.11)
+2. pip install -r requirements.txt
+3. python chat_cli.py
+
+Usage:
+- Type messages after 'user:'
+- Type exit, quit, or bye to end the program
